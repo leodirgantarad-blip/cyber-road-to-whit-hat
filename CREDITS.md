@@ -2,10 +2,10 @@
 
 ## Pembuat
 
-- Nama: `[NAMA KAMU]`
-- Telegram: `@[USERNAME]`
-- WhatsApp: `[LINK]`
-- GitHub: `github.com/[USERNAME]`
+- Nama: `Danken/Mhd.Ali`
+- Telegram: `@D4leoo`
+- WhatsApp: `https://whatsapp.com/channel/0029Vb8XLU0ICVfk3AwgJw0C`
+- GitHub: `github.com/leodrigantarad-blip`
 
 ## Library
 

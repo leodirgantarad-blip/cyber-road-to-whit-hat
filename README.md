@@ -70,7 +70,7 @@ pkg update -y && pkg upgrade -y
 pkg install -y python git unzip
 
 [>] 3. Ambil proyek (atau ekstrak file ZIP-nya)
-git clone https://github.com/[USERNAME]/cyber-road-to-white-hat.git
+git clone https://github.com/leodrigantarad-blip/cyber-road-to-white-hat.git
 cd cyber-road-to-white-hat
 
 [>] 4. Buat virtual environment dan pasang dependency
@@ -334,10 +334,10 @@ Boleh, selama kamu mencantumkan kredit dan mengikuti lisensi MIT.
 ## [*] AUTHOR & KONTAK
 
 ```
-  Nama      : [NAMA KAMU]
-  Telegram  : @[USERNAME]
-  WhatsApp  : [LINK]
-  GitHub    : github.com/[USERNAME]
+  Nama      : Danken/Mhd.Ali
+  Telegram  : @D4Leoo
+  WhatsApp  : https://whatsapp.com/channel/0029Vb8XLU0ICVfk3AwgJw0C
+  GitHub    : github.com/leodrigantarad-blip
 ```
 
 Lihat `CREDITS.md` untuk daftar lengkap kredit dan referensi.
