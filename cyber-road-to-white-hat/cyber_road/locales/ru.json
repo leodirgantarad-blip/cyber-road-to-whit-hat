@@ -1,0 +1,136 @@
+{
+  "app.title": "CYBER :: ROAD TO WHITE HAT",
+  "app.version": "v1.0.0",
+  "app.tagline": ">> Ethical hacking education terminal game - 100% offline, 100% simulation <<",
+
+  "menu.new_game": "NEW GAME",
+  "menu.continue": "CONTINUE",
+  "menu.settings": "SETTINGS",
+  "menu.about": "ABOUT",
+  "menu.quit": "QUIT",
+
+  "hud.credits": "Credits: {value}",
+  "hud.tier": "Tier",
+  "hud.tools": "Tools",
+  "hud.language": "Language",
+
+  "hub.clients": "CLIENTS",
+  "hub.missions": "MISSIONS",
+
+  "client.mr_x.greeting": "I have work for you. Leave no trace.",
+  "client.nadia.greeting": "I have an encrypted file. Can you crack it?",
+  "client.prof_ario.greeting": "Interesting data came across my desk. Shall we analyze it?",
+  "client.zero.greeting": "The client pays well. Just keep the logs clean.",
+  "client.ghost.greeting": "Someone's watching the server. Be quick about it.",
+
+  "mission.accept": "ACCEPT",
+  "mission.decline": "DECLINE",
+  "mission.hint": "HINT",
+  "mission.submit": "SUBMIT",
+  "mission.prompt": "Enter your solution:",
+  "mission.placeholder": "type your answer here",
+  "mission.empty": "[?] Answer cannot be empty.",
+  "mission.success": "MISSION COMPLETE",
+  "mission.fail": "MISSION FAILED - wrong answer, try again.",
+  "mission.reward_text": "+{reward} credits",
+  "mission.done": "DONE",
+  "mission.tier_locked": "Tier {tier}",
+  "mission.need_tool": "Requires tool: {tool} (buy it in the shop)",
+
+  "mission.m001.title": "Caesar Whisper",
+  "mission.m001.brief": "I have an encrypted file. Shift every letter back by the key and send me the plain text.",
+  "mission.m001.hint": "Move each letter backward in the alphabet by the shift value.",
+
+  "mission.m002.title": "Base Line",
+  "mission.m002.brief": "The message is hidden in Base64. Decode it and send me the original word.",
+  "mission.m002.hint": "Base64 turns bytes into 64 safe characters. Use a decoder you trust.",
+
+  "mission.m003.title": "Password Log",
+  "mission.m003.brief": "Look through this login log. Which password finally worked for user nadia?",
+  "mission.m003.hint": "Find the line with status OK for the same user.",
+
+  "mission.m004.title": "Hash Crack Sim",
+  "mission.m004.brief": "This MD5 hash belongs to one of the candidate passwords. Which one matches?",
+  "mission.m004.hint": "Compute the MD5 of each candidate and compare it with the given hash.",
+
+  "mission.m005.title": "Geo Trace",
+  "mission.m005.brief": "Based on these public traces, what place is being shown? Send the place name.",
+  "mission.m005.hint": "Combine the caption with the visual clue in the photo.",
+
+  "mission.m006.title": "Plain Text",
+  "mission.m006.brief": "In this packet capture, which destination port carried a password in plain text?",
+  "mission.m006.hint": "Look for the payload that is not encrypted.",
+
+  "mission.m007.title": "Quote Breaker",
+  "mission.m007.brief": "Which character can close the SQL string and change the structure of the query?",
+  "mission.m007.hint": "Think about the character that opens and closes a string in SQL.",
+
+  "mission.m008.title": "Unescaped",
+  "mission.m008.brief": "Which HTML tag runs JavaScript in the browser? Write only the tag name, without angle brackets.",
+  "mission.m008.hint": "This tag holds client-side script.",
+
+  "mission.m009.title": "Tiny RSA",
+  "mission.m009.brief": "With p=3, q=11, e=7 and ciphertext c=16, what is the plaintext m? Compute d, then m = c^d mod n.",
+  "mission.m009.hint": "n = p*q, phi = (p-1)*(q-1), and d is the modular inverse of e modulo phi.",
+
+  "mission.m010.title": "Brute Force Trail",
+  "mission.m010.brief": "Which source address failed to log in the most times in this log?",
+  "mission.m010.hint": "Count how many FAIL lines each src address appears on.",
+
+  "shop.title": "SHOP",
+  "shop.buy": "BUY",
+  "shop.owned": "OWNED",
+  "shop.locked": "LOCKED",
+  "shop.available": "AVAILABLE",
+  "shop.insufficient": "Not enough credits.",
+  "shop.bought": "Tool purchased.",
+  "shop.unknown": "Unknown tool.",
+  "shop.col_tool": "TOOL",
+  "shop.col_price": "PRICE",
+  "shop.col_status": "STATUS",
+  "shop.col_desc": "DESCRIPTION",
+
+  "tier.1": "NEWBIE",
+  "tier.2": "SCRIPT KIDDIE",
+  "tier.3": "BUG HUNTER",
+  "tier.4": "PENTESTER",
+  "tier.5": "WHITE HAT",
+  "tier.up": "TIER UP: {tier}",
+
+  "tool.password_cracker": "PasswordCracker",
+  "tool.password_cracker.desc": "Simulated wordlist tester for weak passwords.",
+  "tool.net_sniffer": "NetSniffer",
+  "tool.net_sniffer.desc": "Simulated packet viewer for plain-text traffic.",
+  "tool.osint_suite": "OSINT-Suite",
+  "tool.osint_suite.desc": "Simulated public-source data collector.",
+  "tool.crypto_breaker": "CryptoBreaker",
+  "tool.crypto_breaker.desc": "Simulated toolkit for small RSA puzzles.",
+
+  "about.creator": "Author",
+  "about.version": "Version",
+  "about.license": "License",
+  "about.telegram": "Telegram",
+  "about.whatsapp": "WhatsApp",
+  "about.github": "GitHub",
+  "about.disclaimer": "All puzzles are simulations. Use these skills only for legal and ethical purposes.",
+
+  "ui.back": "BACK",
+  "ui.next": "NEXT",
+  "ui.confirm": "CONFIRM",
+  "ui.cancel": "CANCEL",
+  "ui.loading": "Processing...",
+  "ui.ready": "READY",
+  "ui.press_enter": "[*] System ready. Press ENTER to continue...",
+
+  "boot.kernel": "Loading kernel module .........",
+  "boot.shell": "Initializing secure shell .....",
+  "boot.fs": "Mounting virtual filesystem ...",
+  "boot.ready": "System ready.",
+
+  "new.confirm_reset": "[-] A save file exists. Press NEW GAME again to erase it.",
+  "continue.none": "[-] No save file found. Start a NEW GAME first.",
+
+  "settings.language": "LANGUAGE",
+  "settings.reset": "RESET PROGRESS",
+  "settings.reset_confirm": "[-] Press RESET PROGRESS again to erase all progress."
+}

@@ -1,0 +1,175 @@
+{
+  "missions": [
+    {
+      "id": "m001",
+      "tier": 1,
+      "client_id": "nadia",
+      "type": "puzzle_caesar",
+      "title_key": "mission.m001.title",
+      "brief_key": "mission.m001.brief",
+      "data": { "cipher": "KHOOR", "shift": 3 },
+      "solution": "HELLO",
+      "reward": 50,
+      "requires_tool": null,
+      "hint_key": "mission.m001.hint"
+    },
+    {
+      "id": "m002",
+      "tier": 1,
+      "client_id": "zero",
+      "type": "puzzle_base64",
+      "title_key": "mission.m002.title",
+      "brief_key": "mission.m002.brief",
+      "data": { "cipher": "Q1lCRVI=" },
+      "solution": "CYBER",
+      "reward": 60,
+      "requires_tool": null,
+      "hint_key": "mission.m002.hint"
+    },
+    {
+      "id": "m003",
+      "tier": 2,
+      "client_id": "nadia",
+      "type": "puzzle_password",
+      "title_key": "mission.m003.title",
+      "brief_key": "mission.m003.brief",
+      "data": {
+        "lines": [
+          "2026-12-01 10:02 user=nadia pass=Kopi!Senja status=FAILED",
+          "2026-12-01 10:05 user=nadia pass=Kopi!Senja2026 status=OK",
+          "2026-12-01 10:09 user=admin pass=admin123 status=FAILED"
+        ]
+      },
+      "solution": "Kopi!Senja2026",
+      "reward": 90,
+      "requires_tool": null,
+      "hint_key": "mission.m003.hint"
+    },
+    {
+      "id": "m004",
+      "tier": 2,
+      "client_id": "prof_ario",
+      "type": "puzzle_hash",
+      "title_key": "mission.m004.title",
+      "brief_key": "mission.m004.brief",
+      "data": {
+        "algorithm": "MD5",
+        "hash": "21232f297a57a5a743894a0e4a801fc3",
+        "candidates": ["root", "password", "admin", "letmein"]
+      },
+      "solution": "admin",
+      "reward": 100,
+      "requires_tool": null,
+      "hint_key": "mission.m004.hint"
+    },
+    {
+      "id": "m005",
+      "tier": 3,
+      "client_id": "ghost",
+      "type": "puzzle_osint",
+      "title_key": "mission.m005.title",
+      "brief_key": "mission.m005.brief",
+      "data": {
+        "lines": [
+          "Foto profil: menara radio dengan papan nama toko di atasnya",
+          "Caption: ngopi dulu sebelum shift malam @ KOPI SENJA",
+          "Geotag: pusat kota, sekitar pukul 19.40"
+        ]
+      },
+      "solution": "KOPI SENJA",
+      "reward": 120,
+      "requires_tool": "osint_suite",
+      "hint_key": "mission.m005.hint"
+    },
+    {
+      "id": "m006",
+      "tier": 3,
+      "client_id": "zero",
+      "type": "puzzle_pcap",
+      "title_key": "mission.m006.title",
+      "brief_key": "mission.m006.brief",
+      "data": {
+        "lines": [
+          "SRC 10.0.0.5:51322 -> DST 10.0.0.9:21   TCP  PAYLOAD: USER anon",
+          "SRC 10.0.0.5:51322 -> DST 10.0.0.9:21   TCP  PAYLOAD: PASS hunter2",
+          "SRC 10.0.0.7:44190 -> DST 10.0.0.9:443  TLS  PAYLOAD: (encrypted)"
+        ]
+      },
+      "solution": "21",
+      "reward": 130,
+      "requires_tool": "net_sniffer",
+      "hint_key": "mission.m006.hint"
+    },
+    {
+      "id": "m007",
+      "tier": 4,
+      "client_id": "ghost",
+      "type": "puzzle_sqli",
+      "title_key": "mission.m007.title",
+      "brief_key": "mission.m007.brief",
+      "data": {
+        "lines": [
+          "query = SELECT * FROM users WHERE name = '<input>'",
+          "Input dari form login dimasukkan langsung tanpa sanitasi."
+        ]
+      },
+      "solution": "'",
+      "reward": 160,
+      "requires_tool": null,
+      "hint_key": "mission.m007.hint"
+    },
+    {
+      "id": "m008",
+      "tier": 4,
+      "client_id": "mr_x",
+      "type": "puzzle_xss",
+      "title_key": "mission.m008.title",
+      "brief_key": "mission.m008.brief",
+      "data": {
+        "lines": [
+          "Komentar pengguna ditampilkan tanpa escaping.",
+          "Template halaman: <p>{komentar}</p>"
+        ]
+      },
+      "solution": "script",
+      "reward": 170,
+      "requires_tool": null,
+      "hint_key": "mission.m008.hint"
+    },
+    {
+      "id": "m009",
+      "tier": 5,
+      "client_id": "mr_x",
+      "type": "puzzle_rsa",
+      "title_key": "mission.m009.title",
+      "brief_key": "mission.m009.brief",
+      "data": { "p": 3, "q": 11, "e": 7, "c": 16 },
+      "solution": "4",
+      "reward": 220,
+      "requires_tool": "crypto_breaker",
+      "hint_key": "mission.m009.hint"
+    },
+    {
+      "id": "m010",
+      "tier": 5,
+      "client_id": "prof_ario",
+      "type": "puzzle_forensic",
+      "title_key": "mission.m010.title",
+      "brief_key": "mission.m010.brief",
+      "data": {
+        "lines": [
+          "10:01:12 AUTH FAIL user=root  src=10.0.0.66",
+          "10:01:14 AUTH FAIL user=root  src=10.0.0.66",
+          "10:01:15 AUTH OK   user=admin src=10.0.0.23",
+          "10:01:19 AUTH FAIL user=admin src=10.0.0.66",
+          "10:01:21 AUTH FAIL user=test  src=10.0.0.41",
+          "10:01:25 AUTH FAIL user=root  src=10.0.0.66"
+        ]
+      },
+      "solution": "10.0.0.66",
+      "reward": 250,
+      "requires_tool": null,
+      "hint_key": "mission.m010.hint"
+    }
+  ]
+}

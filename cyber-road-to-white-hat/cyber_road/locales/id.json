@@ -1,0 +1,136 @@
+{
+  "app.title": "CYBER :: ROAD TO WHITE HAT",
+  "app.version": "v1.0.0",
+  "app.tagline": ">> Game terminal edukasi ethical hacking - 100% offline, 100% simulasi <<",
+
+  "menu.new_game": "NEW GAME",
+  "menu.continue": "CONTINUE",
+  "menu.settings": "SETTINGS",
+  "menu.about": "ABOUT",
+  "menu.quit": "QUIT",
+
+  "hud.credits": "Credits: {value}",
+  "hud.tier": "Tier",
+  "hud.tools": "Tools",
+  "hud.language": "Bahasa",
+
+  "hub.clients": "KLIEN",
+  "hub.missions": "MISI",
+
+  "client.mr_x.greeting": "Aku punya pekerjaan untukmu. Jangan tinggalkan jejak.",
+  "client.nadia.greeting": "Aku punya file terenkripsi. Bisa kamu pecahkan?",
+  "client.prof_ario.greeting": "Ada data menarik di mejaku. Mau kita analisis bersama?",
+  "client.zero.greeting": "Klien ini membayar mahal. Asal log-nya tetap bersih.",
+  "client.ghost.greeting": "Ada yang memantau server itu. Kerjakan dengan cepat.",
+
+  "mission.accept": "TERIMA",
+  "mission.decline": "TOLAK",
+  "mission.hint": "HINT",
+  "mission.submit": "KIRIM",
+  "mission.prompt": "Masukkan solusi:",
+  "mission.placeholder": "ketik jawabanmu di sini",
+  "mission.empty": "[?] Jawaban tidak boleh kosong.",
+  "mission.success": "MISSION COMPLETE",
+  "mission.fail": "MISSION FAILED - jawaban salah, coba lagi.",
+  "mission.reward_text": "+{reward} kredit",
+  "mission.done": "SELESAI",
+  "mission.tier_locked": "Tier {tier}",
+  "mission.need_tool": "Butuh tool: {tool} (beli dulu di shop)",
+
+  "mission.m001.title": "Bisikan Caesar",
+  "mission.m001.brief": "Aku punya file terenkripsi. Geser setiap huruf mundur sesuai kunci, lalu kirim teks aslinya.",
+  "mission.m001.hint": "Geser setiap huruf mundur di alfabet sebanyak nilai shift.",
+
+  "mission.m002.title": "Jalur Base",
+  "mission.m002.brief": "Pesan ini disembunyikan dengan Base64. Decode dan kirim kata aslinya.",
+  "mission.m002.hint": "Base64 mengubah byte menjadi 64 karakter aman. Gunakan decoder yang kamu percaya.",
+
+  "mission.m003.title": "Log Password",
+  "mission.m003.brief": "Periksa log login ini. Password apa yang akhirnya berhasil untuk user nadia?",
+  "mission.m003.hint": "Cari baris dengan status OK untuk user yang sama.",
+
+  "mission.m004.title": "Simulasi Crack Hash",
+  "mission.m004.brief": "Hash MD5 ini milik salah satu kandidat password. Yang mana yang cocok?",
+  "mission.m004.hint": "Hitung MD5 tiap kandidat lalu bandingkan dengan hash yang diberikan.",
+
+  "mission.m005.title": "Jejak Geo",
+  "mission.m005.brief": "Dari jejak publik ini, tempat apa yang ditunjukkan? Kirim nama tempatnya.",
+  "mission.m005.hint": "Gabungkan caption dengan petunjuk visual pada foto.",
+
+  "mission.m006.title": "Teks Polos",
+  "mission.m006.brief": "Dari capture paket ini, port tujuan mana yang membawa password dalam teks biasa?",
+  "mission.m006.hint": "Cari payload yang tidak terenkripsi.",
+
+  "mission.m007.title": "Pemutus Kutip",
+  "mission.m007.brief": "Karakter apa yang bisa menutup string SQL dan mengubah struktur query?",
+  "mission.m007.hint": "Pikirkan karakter yang dipakai untuk membuka dan menutup string di SQL.",
+
+  "mission.m008.title": "Tanpa Escaping",
+  "mission.m008.brief": "Tag HTML apa yang bisa menjalankan JavaScript di browser? Tulis nama tag saja, tanpa tanda < dan >.",
+  "mission.m008.hint": "Tag ini menyimpan kode yang berjalan di sisi klien.",
+
+  "mission.m009.title": "RSA Mini",
+  "mission.m009.brief": "Dengan p=3, q=11, e=7, dan ciphertext c=16, berapa plaintext m? Hitung d, lalu m = c^d mod n.",
+  "mission.m009.hint": "n = p*q, phi = (p-1)*(q-1), dan d adalah invers modular e terhadap phi.",
+
+  "mission.m010.title": "Jejak Brute Force",
+  "mission.m010.brief": "Alamat sumber mana yang paling sering gagal login pada log ini?",
+  "mission.m010.hint": "Hitung berapa kali tiap alamat src muncul di baris FAIL.",
+
+  "shop.title": "SHOP",
+  "shop.buy": "BELI",
+  "shop.owned": "DIMILIKI",
+  "shop.locked": "TERKUNCI",
+  "shop.available": "TERSEDIA",
+  "shop.insufficient": "Kredit tidak cukup.",
+  "shop.bought": "Tool berhasil dibeli.",
+  "shop.unknown": "Tool tidak dikenal.",
+  "shop.col_tool": "TOOL",
+  "shop.col_price": "HARGA",
+  "shop.col_status": "STATUS",
+  "shop.col_desc": "DESKRIPSI",
+
+  "tier.1": "NEWBIE",
+  "tier.2": "SCRIPT KIDDIE",
+  "tier.3": "BUG HUNTER",
+  "tier.4": "PENTESTER",
+  "tier.5": "WHITE HAT",
+  "tier.up": "NAIK TIER: {tier}",
+
+  "tool.password_cracker": "PasswordCracker",
+  "tool.password_cracker.desc": "Simulasi penguji wordlist untuk password lemah.",
+  "tool.net_sniffer": "NetSniffer",
+  "tool.net_sniffer.desc": "Simulasi pembaca paket untuk trafik teks biasa.",
+  "tool.osint_suite": "OSINT-Suite",
+  "tool.osint_suite.desc": "Simulasi pengumpul data dari sumber publik.",
+  "tool.crypto_breaker": "CryptoBreaker",
+  "tool.crypto_breaker.desc": "Simulasi toolkit untuk puzzle RSA kecil.",
+
+  "about.creator": "Pembuat",
+  "about.version": "Versi",
+  "about.license": "Lisensi",
+  "about.telegram": "Telegram",
+  "about.whatsapp": "WhatsApp",
+  "about.github": "GitHub",
+  "about.disclaimer": "Semua puzzle hanya simulasi. Gunakan ilmu ini hanya untuk tujuan legal dan etis.",
+
+  "ui.back": "KEMBALI",
+  "ui.next": "LANJUT",
+  "ui.confirm": "KONFIRMASI",
+  "ui.cancel": "BATAL",
+  "ui.loading": "Memproses...",
+  "ui.ready": "SIAP",
+  "ui.press_enter": "[*] Sistem siap. Tekan ENTER untuk melanjutkan...",
+
+  "boot.kernel": "Memuat modul kernel .........",
+  "boot.shell": "Menyiapkan secure shell .....",
+  "boot.fs": "Memasang virtual filesystem ...",
+  "boot.ready": "Sistem siap.",
+
+  "new.confirm_reset": "[-] Save file sudah ada. Tekan NEW GAME sekali lagi untuk menghapusnya.",
+  "continue.none": "[-] Save file tidak ditemukan. Mulai NEW GAME dulu.",
+
+  "settings.language": "BAHASA",
+  "settings.reset": "RESET PROGRES",
+  "settings.reset_confirm": "[-] Tekan RESET PROGRES sekali lagi untuk menghapus semua progres."
+}

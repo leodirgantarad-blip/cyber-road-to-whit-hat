@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cyber-road-to-white-hat"
+version = "1.0.0"
+description = "Game terminal edukasi ethical hacking - 100% offline, 100% simulasi."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "[NAMA KAMU]" }]
+requires-python = ">=3.10"
+keywords = ["terminal", "game", "ethical-hacking", "education", "textual", "rich"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Environment :: Console",
+    "Topic :: Games/Entertainment :: Puzzle Games",
+    "Topic :: Education",
+    "License :: OSI Approved :: MIT License",
+]
+dependencies = [
+    "textual>=0.50",
+    "rich>=13",
+]
+
+[project.scripts]
+cyber-road = "cyber_road.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["cyber_road*"]
+
+[tool.setuptools.package-data]
+cyber_road = [
+    "missions/*.json",
+    "clients/*.json",
+    "locales/*.json",
+]
